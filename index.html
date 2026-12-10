@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ritesh Gangwar portfolio</title>
-<meta name="claude:search" content="A personal 3D portfolio website for a network engineer in training, full-stack developer and data analyst. A draggable 3D network topology with packets moving along the links fills the top. Below are the CCNA and CCNP path, a working subnet calculator, project cards with 3D tilt, data dashboards, internships and education, freelance pricing and contact links.">
+<meta name="claude:search" content="A personal 3D portfolio website for a network and security engineer in training. A draggable 3D network topology with packets moving along the links fills the top. Below are the CCNA and CCNP path, a working subnet calculator, project cards with 3D tilt, data dashboards, security practices, internships and education, and contact links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -39,7 +39,7 @@ nav .links a{text-decoration:none;color:var(--mute);padding:6px 0}
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
 @media(max-width:700px){nav{flex-wrap:nowrap;gap:14px;padding-block:10px}nav b{flex:none}nav .links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:18px;mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none;font-size:14px}}
 </style>
-<nav><b>ritesh<i>.</i>net</b><div class="links"><a href="#path">Network path</a><a href="#projects">Projects</a><a href="#subnet">Subnet tool</a><a href="#work">Experience</a><a href="#freelance">Freelance</a><a href="#contact">Contact</a></div></nav>
+<nav><b>ritesh<i>.</i>net</b><div class="links"><a href="#path">Network path</a><a href="#security">Security</a><a href="#projects">Projects</a><a href="#subnet">Subnet tool</a><a href="#work">Experience</a><a href="#contact">Contact</a></div></nav>
 
 <style>
 .hero{position:relative;min-height:min(100svh,940px);display:grid;align-items:end;padding-top:84px;background:radial-gradient(120% 90% at 70% 40%,#1a1840 0%,var(--bg) 62%)}
@@ -72,11 +72,11 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
 <header class="hero" id="top">
   <div class="fig" id="scene" aria-label="Interactive 3D network topology. Drag to rotate."></div>
   <div class="htxt">
-    <div class="tag">Studying CCNA now, CCNP next</div>
-    <h1>Ritesh Gangwar<span>Network engineer in training. Full-stack developer and data analyst by trade.</span></h1>
-    <p>I build the production software a textile export house runs on, and I'm learning to build the networks it runs over.</p>
+    <div class="tag">Open to network &amp; security roles</div>
+    <h1>Ritesh Gangwar<span>Network &amp; security engineer in training. CCNA in progress.</span></h1>
+    <p>B.Tech CSE. I already run production systems for an export house: users, access, databases, backups. Now I'm going deep on the networks underneath and how to secure them.</p>
     <div class="btns"><a class="btn main" href="#projects">See projects</a><a class="btn" href="Resume.pdf">Resume</a></div>
-    <div class="stats"><div><b>2+</b>years building</div><div><b>18</b>systems built solo</div><div><b>4</b>internships</div></div>
+    <div class="stats"><div><b>2+</b>years building</div><div><b>CCNA</b>in progress</div><div><b>18</b>systems run solo</div><div><b>4</b>internships</div></div>
   </div>
   <div class="legend" aria-hidden="true">
     <div><i style="background:var(--coral)"></i>Core routers</div>
@@ -88,7 +88,7 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
 </header>
 
 <style>
-.path{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .cert{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px}
 .cert.now{border-color:#ff5a3c66;background:linear-gradient(160deg,#ff5a3c14,var(--bg2) 45%)}
 .cert h3{font-size:26px;margin:10px 0 4px}
@@ -98,11 +98,12 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
 .topics{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:2px}
 .topics li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
 .topics em{font-style:normal;font-size:13px;color:var(--coral);white-space:nowrap}
-@media(max-width:720px){.path{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.path{grid-template-columns:minmax(0,1fr)}}
+.cert.sec .st{color:#7dffb0}
 </style>
 <section class="band" id="path"><div class="wrap">
   <h2>From packets to production</h2>
-  <p class="lead">My next step is networking and cyber security. The plan is Cisco's own path: get the fundamentals right with CCNA, then go deep on enterprise networks with CCNP.</p>
+  <p class="lead">I'm moving my career into networking and cyber security. The plan: CCNA for the fundamentals, then security and CCNP Enterprise to go deep.</p>
   <div class="path">
     <div class="cert now"><span class="st">In progress</span><h3>CCNA 200-301</h3><small>Cisco Certified Network Associate</small>
       <ul class="topics">
@@ -122,6 +123,38 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
         <li>Assurance &amp; monitoring</li>
         <li>Automation with Python &amp; REST APIs</li>
       </ul></div>
+    <div class="cert sec"><span class="st">Security track</span><h3>Network security</h3><small>Alongside CCNA and CCNP</small>
+      <ul class="topics">
+        <li>Firewalls &amp; zone-based policy</li>
+        <li>VPNs: site-to-site &amp; remote access</li>
+        <li>Layer 2 attacks &amp; port security</li>
+        <li>AAA, RADIUS &amp; TACACS+</li>
+        <li>Logging, SIEM &amp; incident basics</li>
+        <li>CompTIA Security+ level foundations</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<style>
+#security{background:var(--bg2);border-top:1px solid var(--line)}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sg div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.sg h3{font-size:19px;margin:0 0 8px}
+.sg p{margin:0 0 12px;color:#c4c9ea;font-size:15px}
+.sg small{color:#7dffb0;font-size:13px}
+@media(max-width:980px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="security"><div class="wrap">
+  <h2>Security I already practise</h2>
+  <p class="lead">Running a company's systems alone means owning who gets in, what they can see, and how to recover when something breaks.</p>
+  <div class="sg">
+    <div><h3>Least-privilege access</h3><p>Role-based logins so each user sees only their department's data.</p><small>PropCRM, TextileDocs</small></div>
+    <div><h3>Tenant isolation</h3><p>Row-level security policies keep each company's data invisible to the others.</p><small>IMS Pro, Supabase RLS</small></div>
+    <div><h3>Backup &amp; recovery</h3><p>Off-site copies of production databases, kept outside the main provider.</p><small>ksc-backups</small></div>
+    <div><h3>Audit trails</h3><p>Every stock change logged with who made it and when.</p><small>IMS Pro</small></div>
+    <div><h3>Approval workflows</h3><p>Financial adjustments need sign-off in the app instead of on loose paper slips.</p><small>Delishh adjustments</small></div>
+    <div><h3>User management</h3><p>Onboarding and offboarding for the daily users of internal tools.</p><small>KSC systems</small></div>
   </div>
 </div></section>
 
@@ -164,7 +197,7 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="projects"><div class="wrap">
-  <h2>Software that runs a real business</h2>
+  <h2>Systems I build and run</h2>
   <p class="lead">Production tracking, export paperwork, costing, quality control and dispatch for a home-textiles manufacturer and its sister food businesses, plus SaaS and client builds.</p>
   <div class="filters" id="flt"></div>
   <div class="grid" id="grid"></div>
@@ -247,42 +280,6 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
 </div></section>
 
 <style>
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-bottom:40px}
-.svc div{background:var(--bg);padding:22px}
-.svc h3{font-size:19px;margin-bottom:6px}
-.svc p{margin:0;color:var(--mute);font-size:15px}
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
-.plan{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
-.plan.pop{border-color:var(--coral);background:linear-gradient(160deg,#ff5a3c18,var(--bg2) 50%)}
-.plan .nm{font-weight:600;color:var(--mute);font-size:15px}
-.plan .pr{font:800 clamp(32px,4vw,42px)/1.1 Sora,sans-serif;margin:6px 0 4px;white-space:nowrap}
-.plan .pr small{font-size:16px;color:var(--mute);font-weight:500}
-.plan>p{color:var(--mute);font-size:15px;margin:0 0 16px}
-.plan ul{list-style:none;padding:0;margin:0 0 22px;flex:1}
-.plan li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
-.plan li::before{content:"✓ ";color:var(--coral);font-weight:700}
-.plan .btn{justify-content:center}
-@media(max-width:860px){.svc,.plans{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="freelance"><div class="wrap">
-  <h2>Freelance work</h2>
-  <p class="lead">I also take on outside projects, from a single landing page to full business software.</p>
-  <div class="svc">
-    <div><h3>Business websites</h3><p>Fast, SEO-ready Next.js sites that turn visitors into enquiries.</p></div>
-    <div><h3>E-commerce stores</h3><p>Online stores with payments, cart and a smooth checkout.</p></div>
-    <div><h3>Data dashboards</h3><p>Power BI and Excel dashboards for KPIs and MIS reporting.</p></div>
-    <div><h3>AI &amp; automation</h3><p>Workflows with n8n, Python and Apps Script that remove manual work.</p></div>
-    <div><h3>Custom SaaS &amp; web apps</h3><p>Inventory, CRM and QC systems: multi-user and production-ready.</p></div>
-    <div><h3>Export documentation</h3><p>PI, final invoices and packing lists in buyer formats, with PDF and Excel export.</p></div>
-  </div>
-  <div class="plans">
-    <div class="plan"><span class="nm">Starter</span><div class="pr">₹8,000</div><p>A clean web presence for a small business.</p><ul><li>Single landing page</li><li>Mobile responsive</li><li>Contact form</li><li>3-day delivery</li><li>2 revisions</li></ul><a class="btn" href="#contact">Get started</a></div>
-    <div class="plan pop"><span class="nm">Professional · most popular</span><div class="pr">₹25,000</div><p>A full business website built to grow.</p><ul><li>5-page website</li><li>Next.js with SEO</li><li>CMS integration</li><li>7-day delivery</li><li>Unlimited revisions</li></ul><a class="btn main" href="#contact">Get started</a></div>
-    <div class="plan"><span class="nm">Enterprise</span><div class="pr">₹1,00,000<small>+</small></div><p>Custom SaaS or business software, production-ready.</p><ul><li>Full-stack web app or SaaS</li><li>Multi-user auth and roles</li><li>Inventory, CRM or docs modules</li><li>PDF and Excel export</li><li>3 months support included</li></ul><a class="btn" href="#contact">Let's discuss</a></div>
-  </div>
-</div></section>
-
-<style>
 #contact{text-align:left;background:var(--bg2);border-top:1px solid var(--line)}
 .cta{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
 .cta h2{font-size:clamp(40px,6vw,72px)}
@@ -294,8 +291,8 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 @media(max-width:720px){.cta{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="contact"><div class="wrap cta">
-  <div><h2>Let's build the network, then the app on top.</h2>
-  <p class="lead" style="margin:18px 0 26px">Open to networking, NOC and security roles, and to freelance builds.</p>
+  <div><h2>Hiring for network or security? Let's talk.</h2>
+  <p class="lead" style="margin:18px 0 26px">Looking for network engineer, NOC and junior security analyst roles. Happy to start at L1 and grow.</p>
   <div class="btns"><a class="btn main" href="https://wa.me/919456811923">WhatsApp me</a><a class="btn" href="Resume.pdf">View resume</a></div></div>
   <div class="cl">
     <a href="mailto:gangwarritesh3@gmail.com"><small>Email</small><b>gangwarritesh3@gmail.com</b></a>
@@ -351,7 +348,7 @@ if(!reduce&&fine){
   grid.addEventListener('pointerout',e=>{const c=e.target.closest('.card');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
 }
 
-const skills=[["Networking (learning)",["Subnetting & VLSM","VLANs","STP","OSPF","ACLs & NAT","Cisco IOS","Packet Tracer"]],["Frontend",["React","Next.js","Vite","Tailwind CSS","JavaScript"]],["Backend & databases",["Supabase","PostgreSQL","SQL","Prisma","Node.js","Express"]],["Data & analytics",["Python","Pandas","Matplotlib","Power BI","MS Excel"]],["Automation & AI",["Google Apps Script","n8n","ExcelJS","Claude","Gemini"]],["Hosting",["Vercel","Railway","Cloudinary","GitHub"]]];
+const skills=[["Networking (learning)",["Subnetting & VLSM","VLANs & trunking","STP","OSPF","ACLs & NAT","DHCP & DNS","Cisco IOS CLI","Packet Tracer"]],["Security",["Network security basics","Firewalls (learning)","Port security","Role-based access","Row-level security","Backup & recovery"]],["Frontend",["React","Next.js","Vite","Tailwind CSS","JavaScript"]],["Backend & databases",["Supabase","PostgreSQL","SQL","Prisma","Node.js","Express"]],["Data & analytics",["Python","Pandas","Matplotlib","Power BI","MS Excel"]],["Automation & AI",["Google Apps Script","n8n","ExcelJS","Claude","Gemini"]],["Hosting",["Vercel","Railway","Cloudinary","GitHub"]]];
 document.getElementById('skills').innerHTML='<h2>Skills</h2>'+skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 const jobs=[["Data Analytics Intern","Digitaldict Technology Pvt Ltd","Feb 2025 – Jul 2025","Real-world datasets: collection, cleaning, statistical analysis and Power BI reports."],["Web Development Intern","Watcoder.com","Aug 2024 – Jan 2025","Responsive websites with clean UI that work across devices."],["Python Development Intern","OctaNet Services Pvt Ltd","Jul 2024 – Aug 2024","Python automation scripts, with a lot of debugging along the way."],["Data Analyst Intern","Cognifyz Technologies","Jun 2024 – Jul 2024","Restaurant data analysis in Python with Jupyter and Google Colab."]];
 const edu=[["B.Tech, Computer Science & Engineering","Invertis University, Bareilly","2021 – 2025","Focus on data analytics, web development and cyber security."],["Intermediate (Class XII), Science with Maths","SDRD SVM Inter College, Baheri","2018 – 2021",""]];
